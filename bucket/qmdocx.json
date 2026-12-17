@@ -1,13 +1,13 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Typst to Word: a Typst file as a .docx that Word edits as its own",
   "homepage": "https://github.com/birdorbs/quillmark/tree/main/crates/quillmark-docx-cli",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/birdorbs/quillmark/releases/download/quillmark-docx-v1.0.2/quillmark-docx-cli-x86_64-pc-windows-msvc-v1.0.2.zip",
-      "hash": "e927f2c968c436cd9d58dd85c9db7e4857ce952372a37fa1bab573c2d5e731e2",
-      "extract_dir": "quillmark-docx-cli-x86_64-pc-windows-msvc-v1.0.2"
+      "url": "https://github.com/birdorbs/quillmark/releases/download/quillmark-docx-v1.0.3/quillmark-docx-cli-x86_64-pc-windows-msvc-v1.0.3.zip",
+      "hash": "a891a504f739b042c6f790bc84dd9797d378a6af75ab5d9e221447097dcbbf5c",
+      "extract_dir": "quillmark-docx-cli-x86_64-pc-windows-msvc-v1.0.3"
     }
   },
   "bin": "qmdocx.exe"

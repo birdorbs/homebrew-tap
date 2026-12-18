@@ -5,6 +5,10 @@ class Qmdocx < Formula
   license "Apache-2.0"
 
   on_macos do
+    on_arm do
+      url "https://github.com/birdorbs/quillmark/releases/download/quillmark-docx-v1.0.3/quillmark-docx-cli-aarch64-apple-darwin-v1.0.3.tar.gz"
+      sha256 "68083513f1dbb966b50d0a6ee7be7b537f05a2517dfcb7bb604653ec58621a5b"
+    end
   end
 
   on_linux do
